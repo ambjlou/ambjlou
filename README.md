@@ -1,16 +1,13 @@
-## Hi there 👋
+##  Mission
+Security-focused student engineer seeking to develop skills in system hardening and access control.
 
-<!--
-**ambjlou/ambjlou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧰 Technical Toolkit
 
-Here are some ideas to get you started:
+**Operating Systems**
+- Windows Server
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages**
+- Python
+
+**Frameworks & Standards**
+- NIST CSF
